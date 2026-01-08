@@ -1,8 +1,20 @@
-class parcheggio{
-
+class Parcheggio{
+  MAX_CAPIENZA : int
+  -listaVeicoli : ArrayList<Veicolo>
+  +Parcheggio(capienza: int)
+  +
 
 }
 class veicolo{
     -targa : String
     -tipo : boolean
+    -minuti : int
+    +Veicolo(): void
+    +setTarga() : String
+    +setTipo()  : boolean
+    +setMinuti() : int
+    +getTarga()  : String
+    +getTipo()  : boolean
+    +getMinuti() : int
+
 }
