@@ -1,0 +1,8 @@
+class parcheggio{
+
+
+}
+class veicolo{
+    -targa : String
+    -tipo : boolean
+}
